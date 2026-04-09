@@ -49,3 +49,15 @@
     filter: invert(1) brightness(2);
   }
 }
+
+html{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+#ui {
+padding: 15px 20px;
+border:1px solid #08060d;
+border-radius: 16px;
+display: inline-block;
+}
