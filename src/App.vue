@@ -1,7 +1,8 @@
 <script setup>
 const dateNow = new Date().toLocaleDateString();
+const id = 'ui'
 </script>
 
 <template>
-  <div>{{ dateNow }}</div>
+  <div :id>{{ dateNow }}</div>
 </template>
