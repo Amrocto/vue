@@ -4,12 +4,12 @@ const id = ref('color');
 </script>
 
 <template>
-    <button .id><slot></slot></button>
+    <button :id><slot></slot></button>
 </template>
 
 <style scoped>
     #color{
-    background:#008BFE;
+    background:var(--btn-bg);
     padding: 16px 10px;
     border-radius: 100px;
     color:#fff;
@@ -23,7 +23,7 @@ const id = ref('color');
 }
 
     #color:hover{
-        background:#006FCB;
+        background:var(--btn-hover);
         transition: all 0.2s ease-in-out;
     }
 </style>

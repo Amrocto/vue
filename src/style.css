@@ -1,3 +1,8 @@
+:root{
+  --btn-bg:#008BFE;
+  --btn-hover:#006FCB;
+}
+
 body{
   display: flex;
   align-items: center;
