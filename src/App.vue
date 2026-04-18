@@ -1,7 +1,10 @@
 <script setup>
-const dateNow = new Date().toLocaleDateString();
+// const dateNow = new Date().toLocaleDateString();
+import Button from './components/Button.vue';
 </script>
 
 <template>
-  <div>{{ dateNow }}</div>
+  <Button>Начать игру</Button>
+  <!-- <div>{{ dateNow }}</div> -->
 </template>
+
